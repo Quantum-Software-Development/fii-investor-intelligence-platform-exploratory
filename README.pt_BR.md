@@ -1047,4 +1047,40 @@ Esta arquitetura transforma um pipeline de dados tradicional em um **sistema com
 <br><br>
 <br><br>
 
-https://github.com/user-attachments/assets/ae4f8cc0-e91d-40fb-a6d8-7be4ee05eb34
+<!-- ======================================= Start DEFAULT Footer ===========================================  -->
+<br><br>
+
+
+## 💌 [Let the data flow... Ping Me !](mailto:fabicampanari@proton.me)
+
+<br>
+
+
+#### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
+
+
+<br>
+
+### <p align="center"> <img src="https://github.com/user-attachments/assets/517fc573-7607-4c5d-82a7-38383cc0537d" />
+
+
+<br><br>
+
+<p align="center">  ────────────── ⊹🔭๋ ──────────────
+
+<!--
+<p align="center">  ────────────── 🛸๋*ੈ✩* 🔭*ੈ₊ ──────────────
+-->
+
+<br>
+
+<p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
+  
+
+  
+#
+ 
+##### <p align="center">Copyright 2026 Quantum Software Development. Code released under the  [MIT license.](https://github.com/user-attachments/assets/ae4f8cc0-e91d-40fb-a6d8-7be4ee05eb34)
+<!-- ======================================= End  DEFAULT Footer ===========================================  -->
+
+

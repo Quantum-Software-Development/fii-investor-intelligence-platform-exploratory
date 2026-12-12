@@ -881,7 +881,12 @@ git commit -m "Update project dependencies"
 
   
 #
+
+<p align="center">
+Copyright © 2026 Fabiana Campanari · Quantum Software Development.<br>
+Licensed under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a>.<br>
+Commercial licensing available: <a href="mailto:fabiana.campanari@proton.me">fabiana.campanari@proton.me</a>
+</p>
  
-##### <p align="center">Copyright 2026 Quantum Software Development. Code released under the  [MIT license.](https://github.com/user-attachments/assets/ae4f8cc0-e91d-40fb-a6d8-7be4ee05eb34)
 <!-- ======================================= End  DEFAULT Footer ===========================================  -->
 

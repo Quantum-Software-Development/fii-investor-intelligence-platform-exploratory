@@ -1041,3 +1041,10 @@ Esta arquitetura transforma um pipeline de dados tradicional em um **sistema com
 [*]() interação em linguagem natural
 
 
+
+
+<br><br>
+<br><br>
+<br><br>
+
+https://github.com/user-attachments/assets/ae4f8cc0-e91d-40fb-a6d8-7be4ee05eb34

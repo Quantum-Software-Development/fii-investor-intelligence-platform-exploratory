@@ -1080,7 +1080,11 @@ Esta arquitetura transforma um pipeline de dados tradicional em um **sistema com
   
 #
  
-##### <p align="center">Copyright 2026 Quantum Software Development. Code released under the  [MIT license.](https://github.com/user-attachments/assets/ae4f8cc0-e91d-40fb-a6d8-7be4ee05eb34)
+<p align="center">
+Copyright © 2026 Fabiana Campanari · Quantum Software Development.<br>
+Licenciado sob a <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a>.<br>
+Licença comercial disponível: <a href="mailto:fabicampanari@proton.me">fabicampanari@proton.me</a>
+</p>
 <!-- ======================================= End  DEFAULT Footer ===========================================  -->
 
 
